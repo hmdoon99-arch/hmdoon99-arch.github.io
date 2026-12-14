@@ -84,6 +84,10 @@ nav a{color:#e6dcf5;text-decoration:none;padding:10px 0}nav a:hover{color:var(--
 footer{background:var(--pd);color:#d9cdee;padding-block:28px;font-size:14px}
 footer a{color:var(--g)}
 </style>
+  .sq{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.sq article{text-align:center}
+.shirt{width:64px;height:60px;margin:0 auto 10px;padding-top:8px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:var(--p);color:var(--g);font:800 24px Changa,sans-serif;clip-path:polygon(25% 0,40% 7%,60% 7%,75% 0,100% 18%,88% 40%,80% 34%,80% 100%,20% 100%,20% 34%,12% 40%,0 18%)}
+.lg article.s .shirt{background:var(--g);color:var(--p)}
 </head>
 <body>
 <nav><div class="w"><b style="display:flex;align-items:center;gap:10px"><span style="width:40px;height:40px;border-radius:50%;background:#4b1f86;border:2px solid #e8b53a;box-shadow:inset 0 0 0 2px #4b1f86,inset 0 0 0 4px #e8b53a;display:flex;align-items:center;justify-content:center;color:#e8b53a;font-size:24px;line-height:1">ز</span>جمهور الزعيم</b> <div><a href="#titles">البطولات</a><a href="#history">المحطات</a><a href="#legends">النجوم</a> <a href="#scorers">الهدافون</a><a href="#squad">اللاعبين</a> <a href="#club">عن النادي</a></div></div></nav>
@@ -128,46 +132,50 @@ footer a{color:var(--g)}
 <h2>لاعبو الفريق الحالي</h2>
 <p class="lead">تشكيلة موسم 2026-27 · المدرب: فلاديمير إيفيتش</p>
 
+<section id="squad"><div class="w">
+<h2>لاعبو الفريق الحالي</h2>
+<p class="lead">تشكيلة موسم 2026-27 · المدرب: فلاديمير إيفيتش</p>
+
 <h3 style="margin:28px 0 12px">حراس المرمى</h3>
-<div class="lg">
-<article class="s"><h3>خالد عيسى</h3><small>رقم 17 · الكابتن</small></article>
-<article><h3>بوسندة</h3><small>رقم 1</small></article>
-<article><h3>ساني</h3><small>رقم 35</small></article>
+<div class="lg sq">
+<article><span class="shirt">1</span><h3>بوسندة</h3></article>
+<article class="s"><span class="shirt">17</span><h3>عيسى</h3><small>الكابتن</small></article>
+<article><span class="shirt">35</span><h3>ساني</h3></article>
 </div>
 
 <h3 style="margin:28px 0 12px">الدفاع</h3>
-<div class="lg">
-<article><h3>رودريغيز</h3><small>رقم 2</small></article>
-<article><h3>مايا</h3><small>رقم 3</small></article>
-<article><h3>بن خالق</h3><small>رقم 4</small></article>
-<article><h3>سكوكو</h3><small>رقم 6</small></article>
-<article><h3>راتنيك</h3><small>رقم 14</small></article>
-<article><h3>إريك</h3><small>رقم 15</small></article>
-<article><h3>لازارو</h3><small>رقم 19</small></article>
-<article><h3>ربيعة</h3><small>رقم 25</small></article>
-<article><h3>نيانج</h3><small>رقم 56</small></article>
-<article><h3>ياسيتش</h3><small>رقم 97</small></article>
+<div class="lg sq">
+<article><span class="shirt">2</span><h3>رودريغيز</h3></article>
+<article><span class="shirt">3</span><h3>مايا</h3></article>
+<article><span class="shirt">4</span><h3>بن خالق</h3></article>
+<article><span class="shirt">6</span><h3>سكوكو</h3></article>
+<article><span class="shirt">14</span><h3>راتنيك</h3></article>
+<article><span class="shirt">15</span><h3>إريك</h3></article>
+<article><span class="shirt">19</span><h3>لازارو</h3></article>
+<article><span class="shirt">25</span><h3>ربيعة</h3></article>
+<article><span class="shirt">56</span><h3>نيانج</h3></article>
+<article><span class="shirt">97</span><h3>ياسيتش</h3></article>
 </div>
 
 <h3 style="margin:28px 0 12px">الوسط</h3>
-<div class="lg">
-<article><h3>جيسيلهارت</h3><small>رقم 5</small></article>
-<article><h3>محمد عباس</h3><small>رقم 8</small></article>
-<article><h3>كاكو</h3><small>رقم 10</small></article>
-<article><h3>بالاسيوس</h3><small>رقم 20</small></article>
-<article><h3>عباس</h3><small>رقم 30</small></article>
-<article><h3>إبراهيم</h3><small>رقم 38</small></article>
-<article><h3>تراوري</h3><small>رقم 70</small></article>
-<article><h3>محمد حميد</h3><small>رقم 88</small></article>
+<div class="lg sq">
+<article><span class="shirt">5</span><h3>جيسيلهارت</h3></article>
+<article><span class="shirt">8</span><h3>البلوشي</h3></article>
+<article><span class="shirt">10</span><h3>كاكو</h3></article>
+<article><span class="shirt">20</span><h3>بالاسيوس</h3></article>
+<article><span class="shirt">30</span><h3>عباس</h3></article>
+<article><span class="shirt">38</span><h3>إبراهيم</h3></article>
+<article><span class="shirt">70</span><h3>تراوري</h3></article>
+<article><span class="shirt">88</span><h3>محمد</h3></article>
 </div>
 
 <h3 style="margin:28px 0 12px">الهجوم</h3>
-<div class="lg">
-<article><h3>جياكوماكيس</h3><small>رقم 7</small></article>
-<article><h3>سانتوس</h3><small>رقم 11</small></article>
-<article><h3>الحسين</h3><small>رقم 13</small></article>
-<article><h3> بابا إيلو</h3><small>رقم 18</small></article>
-<article><h3>رحيمي</h3><small>رقم 21</small></article>
+<div class="lg sq">
+<article><span class="shirt">7</span><h3>جياكوماكيس</h3></article>
+<article><span class="shirt">11</span><h3>سانتوس</h3></article>
+<article><span class="shirt">13</span><h3>الحسين</h3></article>
+<article><span class="shirt">18</span><h3>إيلو</h3></article>
+<article><span class="shirt">21</span><h3>رحيمي</h3></article>
 </div>
 </div></section>
   <h2>أبرز من لبسوا القميص البنفسجي</h2>
